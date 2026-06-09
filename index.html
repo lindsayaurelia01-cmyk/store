@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>School Supplies Store</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">📚 SchoolStore</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Everything You Need for School 🎒</h1>
+  <p>Modern, affordable and high-quality school supplies</p>
+  <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<section id="products" class="products">
+  <h2>Popular Items</h2>
+
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150" />
+      <h3>Notebook Pack</h3>
+      <p>$5.99</p>
+      <button onclick="addToCart('Notebook Pack')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150" />
+      <h3>Pen Set</h3>
+      <p>$3.50</p>
+      <button onclick="addToCart('Pen Set')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150" />
+      <h3>School Bag</h3>
+      <p>$18.00</p>
+      <button onclick="addToCart('School Bag')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/150" />
+      <h3>Geometry Kit</h3>
+      <p>$4.25</p>
+      <button onclick="addToCart('Geometry Kit')">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>
+    We provide modern and affordable school supplies for students of all ages.
+    Our goal is to make learning easier and more organized.
+  </p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: schoolstore@gmail.com</p>
+</section>
+
+<div id="cart" class="cart">
+  🛒 Cart: <span id="cart-count">0</span> items
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
